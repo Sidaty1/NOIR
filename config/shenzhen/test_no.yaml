@@ -1,0 +1,33 @@
+checkpoints:
+  neural_operator: models/shenzhen_neural_operator.pt
+  input_inr: models/shenzhen_input_inr.pt
+  output_inr: models/shenzhen_output_inr.pt
+  normalization_stats: models/normalization_stats.pt # If the latents are already cached, otherwise they are recomputed
+
+data:
+  root: /path/to/Shenzhen
+  image_size: [200, 200]
+  original_size: [512, 512]
+  num_classes: 2
+
+splits:
+  train_ratio: 0.8
+  val_ratio: 0.1
+  test_ratio: 0.1
+  seed: 42
+  split_file: image_splits_seed42.json # you have to add the split file and the dataset in the same directory
+
+sampling:
+  num_points: null                    # null = all pixels; ignored if use_regular_grid is true
+  use_regular_grid: false              # set to true to use regular grid sampling
+  regular_grid_resolution: null       # single int [64] for square or two ints [64, 64] for H x W
+
+inference:
+  inner_steps: 20                      # inner steps for latent optimization
+  reconstruct_full_resolution: false   # true = reconstruct at full image resolution
+  reconstruction_chunk_size: 4000      # chunk size for full-resolution reconstruction
+  visualize_all: true
+
+output:
+  save_dir: ./output/test/no
+  device: cuda

@@ -1,0 +1,40 @@
+checkpoints:
+  input_inr: ./models/shenzhen_input_inr.pt    # trained input INR checkpoint
+  output_inr: ./models/shenzhen_output_inr.pt  # trained output INR checkpoint
+
+data:
+  root: /path/to/Shenzhen
+  image_size: [200, 200]
+  original_size: [512, 512]
+  num_points: null                               # null = all pixels
+  num_classes: 2
+
+splits:
+  train_ratio: 0.8
+  val_ratio: 0.1
+  test_ratio: 0.1
+  seed: 42
+  split_file: image_splits_seed42.json
+
+model:
+  latent_dim_in: 64
+  latent_dim_out: 64
+  hidden_dims: [128]                             # list of hidden layer sizes
+  use_deep_network: true
+
+training:
+  batch_size: 64                                 # can be large with cached latents
+  num_epochs: 1000
+  lr: 1.0e-4
+  weight_decay: 1.0e-4
+  dropout: 0.0
+  noise_std: 0.0
+  early_stopping_patience: 200
+  warmup_epochs: 10
+  inner_steps: 20                                # steps for initial latent caching (done once)
+
+output:
+  save_dir: ./output/train/no
+  cache_dir: null                                # null = save_dir/cached_latents
+  device: cuda
+  vis_interval: 2

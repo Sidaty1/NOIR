@@ -1,0 +1,32 @@
+data:
+  root: /path/to/Shenzhen         # contains img/ and mask/ folders
+  image_size: [200, 200]                    # downsampled resolution fed to the INR
+  original_size: [512, 512]                 # native resolution of the raw images
+  num_points: null                          # points sampled per image (null = all pixels)
+  use_mask: false                           # set to true to load segmentation masks
+
+splits:
+  train_ratio: 0.8
+  val_ratio: 0.1
+  test_ratio: 0.1
+  seed: 42
+  split_file: image_splits_seed42.json
+
+model:
+  latent_dim: 64
+  hidden_dim: 256
+  num_layers: 6
+
+training:
+  batch_size: 1
+  num_epochs: 1000
+  lr_inr: 5.0e-6
+  lr_code: 1.0e-2
+  meta_lr_code: 0
+  inner_steps: 3
+  test_inner_steps: 5
+
+output:
+  save_dir: ./output/train/input_inr
+  device: cuda
+  vis_interval: 2

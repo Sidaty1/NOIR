@@ -1,0 +1,32 @@
+data:
+  root: /path/to/Shenzhen         # contains img/ and mask/ folders
+  image_size: [200, 200]           # downsampled resolution fed to the INR
+  original_size: [512, 512]        # native resolution of the raw images
+  num_points: 100                 # points sampled per image (null = all pixels)
+  n_classes: 2                     # number of segmentation classes
+
+splits:
+  train_ratio: 0.8
+  val_ratio: 0.1
+  test_ratio: 0.1
+  seed: 42
+  split_file: image_splits_seed42.json  # JSON file that caches the train/val/test split
+
+model:
+  latent_dim: 64
+  hidden_dim: 256
+  num_layers: 6
+
+training:
+  batch_size: 1
+  num_epochs: 1000
+  lr_inr: 5.0e-6                   # learning rate for INR weights
+  lr_code: 1.0e-2                  # learning rate for latent codes
+  meta_lr_code: 0                  # meta learning rate for codes (0 = disabled)
+  inner_steps: 10                  # inner-loop optimisation steps during training
+  test_inner_steps: 20             # inner-loop steps at test / evaluation time
+
+output:
+  save_dir: ./output/train/output_inr
+  device: cuda
+  vis_interval: 2                  # save visualisations every N epochs

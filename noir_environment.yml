@@ -1,0 +1,35 @@
+name: noir
+channels:
+  - pytorch
+  - nvidia
+  - pyg
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+  - pip
+
+  # PyTorch (CUDA 11.8 — swap cu118 → cu121 if on CUDA 12)
+  - pytorch::pytorch=2.2
+  - pytorch::torchvision=0.17
+  - pytorch::pytorch-cuda=11.8
+
+  # Core scientific stack
+  - numpy<2.0
+  - scipy
+  - matplotlib
+  - tqdm
+  - pillow
+  - pyyaml
+  - einops
+  - pyyaml
+
+  # PyG and its sparse backends
+  - pyg::pyg
+  - pyg::pytorch-scatter
+  - pyg::pytorch-sparse
+  - pyg::pytorch-cluster
+
+  - pip:
+    - torch-geometric  # fallback if pyg channel doesn't cover your torch version
