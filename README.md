@@ -1,8 +1,8 @@
 # NOIR: Neural Operator mapping for Implicit Representations
 
 <p align="center">
-  <img src="./assets/imgs/noir_teaser.png" alt="NOIR Teaser" width="49%"/>
-  <img src="./assets/imgs/NOIR_overview.png" alt="NOIR Method Overview" width="49%"/>
+  <img src="./assets/imgs/noir_teaser.png" alt="NOIR Teaser" width="60%"/>
+  <img src="./assets/imgs/NOIR_overview.png" alt="NOIR Method Overview" width="38%"/>
 </p>
 
 > **This is a simplified repository made for reviewers to better understand the implementation of NOIR and its technical details.**
