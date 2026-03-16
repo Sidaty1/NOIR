@@ -5,7 +5,6 @@
   <img src="./assets/imgs/NOIR_overview.png" alt="NOIR Method Overview" width="38%"/>
 </p>
 
-> **This is a simplified repository made for reviewers to better understand the implementation of NOIR and its technical details.**
 
 ---
 
