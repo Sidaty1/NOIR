@@ -1,18 +1,23 @@
 # NOIR: Neural Operator mapping for Implicit Representations
 
 <p align="center">
-  <img src="./assets/imgs/noir_teaser.png" alt="NOIR Teaser" width="60%"/>
-  <img src="./assets/imgs/NOIR_overview.png" alt="NOIR Method Overview" width="38%"/>
+  <a href="https://scholar.google.com/citations?user=ThzUNksAAAAJ&hl=fr">Sidaty El Hadramy</a><sup>1</sup> &nbsp;·&nbsp;
+  <a href="https://scholar.google.com/citations?user=PjpzomsAAAAJ&hl=fr">Nazim Haouchine</a><sup>2</sup> &nbsp;·&nbsp;
+  <a href="https://scholar.google.com/citations?user=mDzUzvEAAAAJ&hl=fr">Michael Wehrli</a><sup>1</sup> &nbsp;·&nbsp;
+  <a href="https://scholar.google.com/citations?user=pO9ggmcAAAAJ&hl=fr">Philippe C. Cattin</a><sup>1</sup>
+</p>
+
+<p align="center">
+  <sup>1</sup> Department of Biomedical Engineering, University of Basel, Allschwil, Switzerland &nbsp;|&nbsp;
+  <sup>2</sup> Harvard Medical School, Brigham and Women's Hospital, Boston, United States
 </p>
 
 ---
 
-## Authors
-
-**Sidaty El Hadramy**<sup>1</sup>, **Nazim Haouchine**<sup>2</sup>, **Michael Wehrli**<sup>1</sup>, and **Philippe C. Cattin**<sup>1</sup>
-
-<sup>1</sup> Department of Biomedical Engineering, University of Basel, Allschwil, Switzerland  
-<sup>2</sup> Harvard Medical School, Brigham and Women's Hospital, Boston, United States
+<p align="center">
+  <img src="./assets/imgs/noir_teaser.png" alt="NOIR Teaser" width="60%"/>
+  <img src="./assets/imgs/NOIR_overview.png" alt="NOIR Method Overview" width="38%"/>
+</p>
 
 ---
 
